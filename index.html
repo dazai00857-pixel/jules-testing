@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Minimal Todo App</title>
+  </head>
+  <body class="bg-gray-100 text-gray-800 font-sans min-h-screen flex items-center justify-center">
+    <div id="app" class="w-full max-w-md bg-white rounded-lg shadow-md p-6">
+      <h1 class="text-2xl font-bold mb-4 text-center">Todos</h1>
+
+      <form id="todo-form" class="flex mb-4 gap-2">
+        <input
+          type="text"
+          id="todo-input"
+          class="flex-1 border border-gray-300 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+          placeholder="Add a new task..."
+          aria-label="New task"
+          required
+        />
+        <button
+          type="submit"
+          class="bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600 focus:outline-none focus:ring-2 focus:ring-blue-500"
+        >
+          Add
+        </button>
+      </form>
+
+      <ul id="todo-list" class="space-y-2" aria-live="polite">
+        <!-- Todos will be injected here -->
+      </ul>
+
+      <div id="loading" class="hidden text-center text-gray-500 mt-4">Loading...</div>
+      <div id="error" class="hidden text-center text-red-500 mt-4"></div>
+    </div>
+    <script type="module" src="/src/client/main.ts"></script>
+  </body>
+</html>
